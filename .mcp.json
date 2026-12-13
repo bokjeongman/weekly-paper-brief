@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "arxiv-search": {
+      "command": "python",
+      "args": ["scripts/mcp_arxiv.py"],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+kb/briefs/*-raw.json
+kb/briefs/*-raw.md
+kb/briefs/run-log.txt
+스크린샷*.png
