@@ -22,6 +22,10 @@ try {
         --allowedTools Read Write Edit Glob Grep
     if ($LASTEXITCODE -ne 0) { throw "Claude 실행 실패 (exit $LASTEXITCODE)" }
 
+    # 브리프가 쌓일 때마다 지식베이스 그래프(kb/graph.html)를 다시 만든다.
+    python scripts\build_graph.py
+    if ($LASTEXITCODE -ne 0) { throw "그래프 생성 실패 (exit $LASTEXITCODE)" }
+
     "[$(Get-Date -Format s)] 완료" | Add-Content $log
 }
 catch {
